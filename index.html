@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore three views from NASA’s Atmospheric Waves Experiment in the AGU Hyperwall film.">
+  <title>Atmospheric Waves Experiment | AGU 2026</title>
+  <link rel="stylesheet" href="screen.css">
+  <script src="player.js" defer></script>
+</head>
+<body>
+  <div class="exhibit">
+    <header class="masthead">
+      <div class="mission-title">
+        <img src="media/awe-patch.png" width="84" height="84" alt="AWE mission patch">
+        <div>Atmospheric Waves<br>Experiment</div>
+      </div>
+      <a class="screen-link" href="science.html">Explore the science <span aria-hidden="true">→</span></a>
+    </header>
+
+    <main>
+      <div class="hero">
+        <section class="introduction" aria-labelledby="headline">
+          <h1 id="headline">Waves at the<br class="title-break"> edge of space</h1>
+          <p>From the International Space Station, NASA’s Atmospheric Waves Experiment tracked atmospheric gravity waves in infrared airglow about 85 km above Earth.</p>
+          <div class="film-actions">
+            <button id="play-film" class="primary-button" type="button" aria-controls="film">Play film</button>
+            <button id="full-screen" class="secondary-button" type="button" aria-controls="film">Full screen</button>
+          </div>
+          <p class="runtime">1 min 33 sec <span aria-hidden="true">·</span> Silent film</p>
+        </section>
+
+        <div class="player" id="player">
+          <video id="film" aria-label="AWE Hyperwall film" preload="metadata" playsinline muted
+                 poster="media/awe-iss-airglow.jpg" src="media/awe-hyperwall.mp4">
+            <a href="media/awe-hyperwall.mp4">Open the film</a>
+          </video>
+          <button class="play-overlay" id="play-overlay" type="button" aria-label="Play the AWE film">
+            <span aria-hidden="true"></span>
+          </button>
+          <button class="exit-full-screen" id="exit-full-screen" type="button">Exit full screen</button>
+          <p class="media-error" id="media-error" role="status" hidden>Playback stopped. Try Play film again or <a href="media/awe-hyperwall.mp4">open the video file</a>.</p>
+        </div>
+      </div>
+
+      <nav class="chapters" aria-label="Film chapters">
+        <button class="chapter" type="button" data-start="0.5" aria-controls="film">
+          <img src="media/march-passes.jpg" width="384" height="216" alt="">
+          <span><strong>March 11, 2026</strong><small>Six orbital passes</small></span>
+        </button>
+        <button class="chapter" type="button" data-start="31" aria-controls="film">
+          <img src="media/may-global.jpg" width="384" height="216" alt="">
+          <span><strong>May 26, 2024</strong><small>Global view</small></span>
+        </button>
+        <button class="chapter" type="button" data-start="61.5" aria-controls="film">
+          <img src="media/may-iss.jpg" width="384" height="216" alt="">
+          <span><strong>ISS viewpoint</strong><small>May 26, 2024</small></span>
+        </button>
+      </nav>
+      <noscript><p><a href="media/awe-hyperwall.mp4">Open the AWE Hyperwall film</a></p></noscript>
+    </main>
+
+    <footer>
+      <strong>AGU 2026</strong>
+      <span>NASA Hyperwall film</span>
+      <a href="https://science.nasa.gov/mission/awe/" target="_blank" rel="noopener">NASA mission page</a>
+    </footer>
+  </div>
+</body>
+</html>

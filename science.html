@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore the science | Atmospheric Waves Experiment</title>
+  <link rel="stylesheet" href="screen.css">
+  <script src="science.js" defer></script>
+</head>
+<body>
+  <div class="exhibit">
+    <header class="masthead">
+      <div class="mission-title">
+        <img src="media/awe-patch.png" width="84" height="84" alt="AWE mission patch">
+        <div>Atmospheric Waves<br>Experiment</div>
+      </div>
+      <a class="screen-link" href="index.html"><span aria-hidden="true">←</span> Back to film</a>
+    </header>
+
+    <main class="science" aria-labelledby="science-title">
+      <h1 id="science-title">Tracing waves from weather to space</h1>
+      <p class="science-intro">We put AWE airglow, weather, and stratospheric observations on the same map to investigate where atmospheric waves may come from.</p>
+
+      <div class="science-controls">
+        <div class="choice-group" role="group" aria-label="Region">
+          <button type="button" data-region="japan" aria-pressed="true">Japan</button>
+          <button type="button" data-region="europe" aria-pressed="false">Europe</button>
+        </div>
+        <div class="choice-group" role="group" aria-label="Map view">
+          <button type="button" data-view="movie" aria-pressed="false" hidden>Swath movie</button>
+          <button type="button" data-view="weather" aria-pressed="true">Weather context</button>
+          <button type="button" data-view="airs" aria-pressed="false">AIRS comparison</button>
+        </div>
+      </div>
+      <span id="science-status" class="screen-reader-text" role="status"></span>
+
+      <section class="japan-case" data-figure="japan-weather" aria-labelledby="japan-weather-title">
+        <div class="pass-heading">
+          <h2 id="japan-weather-title">Four consecutive passes over Japan</h2>
+          <p class="observation-date">8 March 2024 · Tap a pass to enlarge its map.</p>
+        </div>
+        <div class="pass-gallery">
+          <a class="pass-card" href="media/japan-01666-weather.png" data-map-title="Japan · 12:28:01 UTC · Weather context">
+            <img src="media/japan-01666-weather.jpg" width="720" height="572" alt="">
+            <span class="pass-card-label"><strong>12:28:01 UTC</strong><small>AWE pass 01666</small></span>
+          </a>
+          <a class="pass-card" href="media/japan-weather.png" data-map-title="Japan · 14:00:53 UTC · Weather context">
+            <img src="media/japan-01667-weather.jpg" width="720" height="572" alt="">
+            <span class="pass-card-label"><strong>14:00:53 UTC</strong><small>AWE pass 01667</small></span>
+          </a>
+          <a class="pass-card" href="media/japan-01668-weather.png" data-map-title="Japan · 15:34:04 UTC · Weather context">
+            <img src="media/japan-01668-weather.jpg" width="720" height="572" alt="">
+            <span class="pass-card-label"><strong>15:34:04 UTC</strong><small>AWE pass 01668</small></span>
+          </a>
+          <a class="pass-card" href="media/japan-01669-weather.png" data-map-title="Japan · 17:06:57 UTC · Weather context">
+            <img src="media/japan-01669-weather.jpg" width="720" height="572" alt="">
+            <span class="pass-card-label"><strong>17:06:57 UTC</strong><small>AWE pass 01669</small></span>
+          </a>
+        </div>
+        <dl class="map-guide pass-guide">
+          <div>
+            <dt><span class="key-color key-awe"></span>AWE airglow</dt>
+            <dd>Follow the purple swaths to see how the wave patterns and the ISS ground track change from pass to pass.</dd>
+          </div>
+          <div>
+            <dt><span class="key-color key-cloud"></span>Cloud-top height</dt>
+            <dd>In the Himawari layer, brighter gray marks higher cloud tops.</dd>
+          </div>
+          <div>
+            <dt><span class="key-color key-rain"></span>Rain and wind</dt>
+            <dd>Satellite rain estimates and MERRA-2 winds show the weather beneath each swath.</dd>
+          </div>
+        </dl>
+      </section>
+      <section class="japan-case" data-figure="japan-airs" aria-labelledby="japan-airs-title" hidden>
+        <div class="pass-heading">
+          <h2 id="japan-airs-title">Four consecutive passes over Japan</h2>
+          <p class="observation-date">8 March 2024 · Tap a pass to enlarge its map.</p>
+        </div>
+        <div class="pass-gallery">
+          <a class="pass-card" href="media/japan-01666-airs.png" data-map-title="Japan · 12:28:01 UTC · AIRS comparison">
+            <img src="media/japan-01666-airs.jpg" width="720" height="572" alt="" loading="lazy">
+            <span class="pass-card-label"><strong>12:28:01 UTC</strong><small>AWE pass 01666</small></span>
+          </a>
+          <a class="pass-card" href="media/japan-airs.png" data-map-title="Japan · 14:00:53 UTC · AIRS comparison">
+            <img src="media/japan-01667-airs.jpg" width="720" height="572" alt="" loading="lazy">
+            <span class="pass-card-label"><strong>14:00:53 UTC</strong><small>AWE pass 01667</small></span>
+          </a>
+          <a class="pass-card" href="media/japan-01668-airs.png" data-map-title="Japan · 15:34:04 UTC · AIRS comparison">
+            <img src="media/japan-01668-airs.jpg" width="720" height="572" alt="" loading="lazy">
+            <span class="pass-card-label"><strong>15:34:04 UTC</strong><small>AWE pass 01668</small></span>
+          </a>
+          <a class="pass-card" href="media/japan-01669-airs.png" data-map-title="Japan · 17:06:57 UTC · AIRS comparison">
+            <img src="media/japan-01669-airs.jpg" width="720" height="572" alt="" loading="lazy">
+            <span class="pass-card-label"><strong>17:06:57 UTC</strong><small>AWE pass 01669</small></span>
+          </a>
+        </div>
+        <dl class="map-guide pass-guide">
+          <div>
+            <dt><span class="key-color key-awe"></span>AWE airglow</dt>
+            <dd>The same four ISS swaths provide the mesospheric view, about 85 km above Earth.</dd>
+          </div>
+          <div>
+            <dt><span class="key-color key-airs"></span>AIRS brightness temperature</dt>
+            <dd>Red and blue mark variations in infrared brightness temperature sensitive to the stratosphere.</dd>
+          </div>
+          <div>
+            <dt>Observation times</dt>
+            <dd>Each map labels the AIRS passes used for comparison. Their times differ from the AWE passes.</dd>
+          </div>
+        </dl>
+      </section>
+      <section class="science-case" data-figure="europe-movie" aria-labelledby="europe-movie-title" hidden>
+        <div class="science-movie">
+          <video id="europe-movie" width="3690" height="1722" controls playsinline muted preload="none"
+                 src="media/europe-swath.mp4" poster="media/europe-swath.jpg" aria-label="Europe AWE swath animation">
+            <a href="media/europe-swath.mp4">Open the Europe swath movie</a>
+          </video>
+        </div>
+        <div>
+          <h2 id="europe-movie-title">AWE swaths over Europe</h2>
+          <p class="observation-date">8–9 September 2024 · 16 sec</p>
+          <dl class="map-guide">
+            <dt><span class="key-color key-awe"></span>Watch the ISS pass</dt>
+            <dd>The purple swaths build as AWE scans across Europe. Look for the passes at 23:13 and 00:47 UTC.</dd>
+            <dt><span class="key-color key-cloud"></span>Weather and AIRS</dt>
+            <dd>Clouds and radar show the evolving weather. Red and blue AIRS tracks add a stratospheric view.</dd>
+          </dl>
+          <button type="button" id="play-europe" class="primary-button science-play" aria-controls="europe-movie">Play movie</button>
+          <p id="europe-error" class="map-timing" role="status" hidden>Playback stopped. <a href="media/europe-swath.mp4">Open the movie file.</a></p>
+        </div>
+      </section>
+      <figure class="science-case" data-figure="europe-weather" hidden>
+        <div class="science-map">
+          <img width="3750" height="1875" src="media/europe-weather.png" loading="lazy" alt="AWE swath over Europe with Meteosat clouds, radar returns, wind arrows and partial AIRS coverage at the top.">
+        </div>
+        <figcaption>
+          <h2>Europe</h2>
+          <p class="observation-date">9 September 2024 · AWE at 00:47 UTC</p>
+          <dl class="map-guide">
+            <dt><span class="key-color key-awe"></span>AWE airglow</dt>
+            <dd>Look for the purple swath crossing the weather system.</dd>
+            <dt><span class="key-color key-cloud"></span>Meteosat cloud imagery</dt>
+            <dd>The grayscale background shows the cloud field.</dd>
+            <dt><span class="key-color key-rain"></span>Radar and wind</dt>
+            <dd>OPERA radar traces precipitation. Blue arrows show upper-tropospheric winds from MERRA-2.</dd>
+          </dl>
+          <p class="map-timing">The red and blue area along the top comes from an earlier AIRS pass.</p>
+          <button type="button" class="enlarge-map" aria-label="Enlarge the Europe weather map">Enlarge map</button>
+        </figcaption>
+      </figure>
+      <figure class="science-case" data-figure="europe-airs" hidden>
+        <div class="science-map">
+          <img width="3750" height="1875" src="media/europe-airs.png" loading="lazy" alt="Europe AWE airglow swath crosses three labeled AIRS tracks showing red and blue brightness temperature departures.">
+        </div>
+        <figcaption>
+          <h2>Europe</h2>
+          <p class="observation-date">9 September 2024 · AWE at 00:47 UTC</p>
+          <dl class="map-guide">
+            <dt><span class="key-color key-awe"></span>AWE airglow</dt>
+            <dd>The purple swath shows the later ISS pass over the same region.</dd>
+            <dt><span class="key-color key-airs"></span>AIRS brightness temperature</dt>
+            <dd>Follow the red and blue patterns across the labeled stratospheric tracks to compare their location and shape with the AWE features.</dd>
+          </dl>
+          <p class="map-timing">The three labeled AIRS passes were on 8 September, from 11:02 to 14:20 UTC.</p>
+          <button type="button" class="enlarge-map" aria-label="Enlarge the Europe AIRS map">Enlarge map</button>
+        </figcaption>
+      </figure>
+    </main>
+
+    <footer>
+      <strong>AGU 2026</strong>
+      <span>Figures from Jaime Aguilar Guerrero’s EGU 2026 presentation materials</span>
+      <a href="https://meetingorganizer.copernicus.org/EGU26/EGU26-22136.html" target="_blank" rel="noopener">EGU abstract</a>
+    </footer>
+  </div>
+
+  <dialog class="map-dialog" id="map-dialog" aria-labelledby="map-dialog-title">
+    <div class="map-dialog-header">
+      <h2 id="map-dialog-title">Enlarged map</h2>
+      <form method="dialog"><button class="secondary-button">Close map</button></form>
+    </div>
+    <img id="enlarged-map" alt="">
+  </dialog>
+</body>
+</html>
